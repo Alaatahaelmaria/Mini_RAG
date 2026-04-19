@@ -72,3 +72,7 @@ $ pip install -r requirements.txt
 $ cp .env.example .env
 ```
 Set your enviroment variables in the '.env' file.
+
+## Run the FastAPI system
+``` bash 
+$ uvicorn main:app --reload --host 0.0.0.0 --port 5000
